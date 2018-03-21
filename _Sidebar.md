@@ -5,6 +5,8 @@
 * Rich Picture
   1. [Versão 1 (Spotify)](https://github.com/Eduardojvr/Requisitos_Spotify/wiki/Rich-picture-vers%C3%A3o-1-(Spotify))
   2. [Versão 2 (Spotify)](https://github.com/Eduardojvr/Requisitos_Spotify/wiki/Rich-picture-vers%C3%A3o-2-(Spotify))
+  3. [Versão 1 (Usuário)](https://github.com/Eduardojvr/Requisitos_Spotify/wiki/Rich-picture-vers%C3%A3o-1-(usu%C3%A1rio))
+
 ----
 * Argumentação 
   1. [Versão 1]()
