@@ -9,8 +9,8 @@
 
 ----
 * Argumentação 
-  1. [Pagamento versão 1](https://github.com/Eduardojvr/Requisitos_Spotify/blob/master/Argumenta%C3%A7%C3%A3o/A%20m%C3%A3o%20livre/Argumenta%C3%A7%C3%A3o%20Pagamentos_v1.JPG)
-  2. [Pagamento versão 2](https://github.com/Eduardojvr/Requisitos_Spotify/wiki/Argumenta%C3%A7%C3%A3o-vers%C3%A3o-2)
-  3.  []
+  1. [Pagamento versão 1 ](https://github.com/Eduardojvr/Requisitos_Spotify/wiki/Argumenta%C3%A7%C3%A3o-vers%C3%A3o-1-(pagamento))
+  2. [Pagamento versão 2](https://github.com/Eduardojvr/Requisitos_Spotify/wiki/Argumenta%C3%A7%C3%A3o-vers%C3%A3o-2-(pagamento))
+  3.  [Artistas versão 1](https://github.com/Eduardojvr/Requisitos_Spotify/wiki/Argumenta%C3%A7%C3%A3o-vers%C3%A3o-1-(Artistas))
 ----
 
