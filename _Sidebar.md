@@ -3,8 +3,8 @@
 ### Artefatos
 ----
 * Rich Picture
-  1. [Versão 1 (Spotify)]()
-  2. [Versão 2 (Spotify)]()
+  1. [Versão 1 (Spotify)](https://github.com/Eduardojvr/Requisitos_Spotify/wiki/Rich-picture-vers%C3%A3o-1-(Spotify))
+  2. [Versão 2 (Spotify)](https://github.com/Eduardojvr/Requisitos_Spotify/wiki/_new)
 ----
 * Argumentação 
   1. [Versão 1]()
