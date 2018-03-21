@@ -1,4 +1,3 @@
-# Argumentação
 
 ## Mão livre
 
