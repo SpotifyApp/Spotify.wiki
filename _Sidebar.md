@@ -14,6 +14,6 @@
   3.  [Artistas versão 1](https://github.com/Eduardojvr/Requisitos_Spotify/wiki/Argumenta%C3%A7%C3%A3o-vers%C3%A3o-1-(Artistas))
 ----
 ### Elicitação de requisitos
-  1. [Elicitação de requisitos de usuário]()
+  1. [Elicitação de requisitos de usuário](https://github.com/Eduardojvr/Spotify/wiki/Plano-de-elicita%C3%A7%C3%A3o-de-requisitos)
   2. [Elicitação de requisitos de marketing]()
 
