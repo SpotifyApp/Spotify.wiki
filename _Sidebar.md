@@ -13,4 +13,7 @@
   2. [Pagamento versão 2](https://github.com/Eduardojvr/Requisitos_Spotify/wiki/Argumenta%C3%A7%C3%A3o-vers%C3%A3o-2-(pagamento))
   3.  [Artistas versão 1](https://github.com/Eduardojvr/Requisitos_Spotify/wiki/Argumenta%C3%A7%C3%A3o-vers%C3%A3o-1-(Artistas))
 ----
+### Elicitação de requisitos
+  1. [Elicitação de requisitos de usuário]()
+  2. [Elicitação de requisitos de marketing]()
 
