@@ -15,5 +15,5 @@
 ----
 ### Elicitação de requisitos
   1. [Elicitação de requisitos de usuário](https://github.com/Eduardojvr/Spotify/wiki/Plano-de-elicita%C3%A7%C3%A3o-de-requisitos)
-  2. [Elicitação de requisitos de marketing]()
+  2. [Elicitação de requisitos de marketing](https://github.com/Eduardojvr/Spotify/wiki/Plano-de-Elicita%C3%A7%C3%A3o-de-Requisitos-de-Marketing)
 
