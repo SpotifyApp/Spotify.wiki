@@ -1,4 +1,4 @@
-<h1><center>Elicitação de requisitos de Marketing<\center></h1>
+<h1><center>Elicitação - Módulo Integração do uso do Spotify em diferentes Hardwares<\center></h1>
 <h3>Histórico de revisão</h3>
 
 Data | Responsável | Versão| Mudança realizada|
@@ -30,7 +30,7 @@ Data | Responsável | Versão| Mudança realizada|
 </p>
 
 ----
-<h1>Técnicas de Coleta de Dados(Elicitação)</h1>
+<h3>Técnicas de Coleta de Dados(Elicitação)</h3>
 <p>De acordo com José Leite[3], cabe ao engenheiro de requisitos selecionar as técnicas a serem utilizadas bem como o esquema de integração entre elas de acordo com o Universo de Informações(Contexto). No desenvolvimento da elicitação de requisitos de integração do Spotify foram utliizadas as seguintes técnicas:  </p>
 
 <h3>Observação</h3>
