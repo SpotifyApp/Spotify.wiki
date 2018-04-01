@@ -54,8 +54,10 @@ Data | Responsável | Versão| Mudança realizada|
 
 Requisito | Observação 1 | Observação 2 | Análise de Protocolo 1|
 :--------- | :------:| :--------:| :------------ |
-Visualizar dispositivos disponíveis    |   |   |   |  <b>X</b> |
-Oferecer instruções para conexão com outros dispositivos    |   |   |   | <b>X</b> |
+Visualizar dispositivos disponíveis.    |   |   | X  |  
+Oferecer instruções para conexão com outros dispositivos.    |   |   | X  | 
+Escolher dispositivo disponível para reprodução.    |   |   | X  | 
+Mostrar música que esta sendo reproduzida em outros dispositivos. |   |   |  X |
 
 ----
 <h2>5. Priorização dos Requisitos. </h2>
