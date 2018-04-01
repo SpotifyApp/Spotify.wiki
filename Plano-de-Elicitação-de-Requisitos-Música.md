@@ -11,7 +11,7 @@ Data | Responsável | Versão| Mudança realizada|
 
 <h2> 🎧 Objetivo </h2>
 
-<p align="justify">Esse documento tem como objetivo apresentar as técnicas aplicadas no levantamento de requisitos da parte de música do spotify, focando também na rastreabilidade, afim de identificar a fonte do levantamento dos requisitos e a base para tomada de decisões. As técnicas utilizadas foram: Observação participativa e Historytelling.</p>
+<p align="justify">Esse documento tem como objetivo apresentar as técnicas aplicadas no levantamento de requisitos da parte de música do spotify, focando também na rastreabilidade, afim de identificar a fonte do levantamento dos requisitos e a base para tomada de decisões. As técnicas utilizadas foram: Observação participativa e Storytelling.</p>
 
 <h3> ℹ️ Universo de informação </h3>
 
@@ -21,10 +21,10 @@ As informações foram obtidas a partir das seguintes fontes:
   <li>Observação participativa</li>
   <li>Vídeo de um usuário utilizando o aplicativo</li>
   <li>Site de informações/documentação do spotify</li>
-  <li>HistoryTelling</li>
+  <li>Storytelling</li>
 </ul>
 
-Como uma forma de manter a rastreabilidade, foi feito um vídeo no qual foi gravado um usuário (Eduardo Júnio), utilizando o aplicativo do spotify, a partir dai, foram identificados alguns requisitos que são listados abaixo.
+<h2>🎧 Requisitos</h2> Como uma forma de manter a rastreabilidade, foi feito um vídeo no qual foi gravado um usuário (Eduardo Júnio), utilizando o aplicativo do spotify, a partir dai, foram identificados alguns requisitos que são listados abaixo.
  
 * Músicas regionais
 * Músicas nacionais
@@ -48,7 +48,7 @@ Como uma forma de manter a rastreabilidade, foi feito um vídeo no qual foi grav
 
 <h2>🎧 Plano de elicitação</h2>
 
-Optou-se por utilizar as técnicas de Observação  e Historytelling para a elicitação dos requisitos relacionados à área de músicas do spotify. Logo abaixo apresentamos uma breve descrição de cada um. 
+Optou-se por utilizar as técnicas de Observação  e Storytelling para a elicitação dos requisitos relacionados à área de músicas do spotify. Logo abaixo apresentamos uma breve descrição de cada um. 
 
 <h3>🔍 Observação Participativa</h3>
 
@@ -56,7 +56,7 @@ Optou-se por utilizar as técnicas de Observação  e Historytelling para a elic
 <p align="justify">Foi decidido que cada membro da equipe iria levantar os requisitos do tema que cada um ficou, fazendo uma observação participativa como usuário dos serviços que o Spotify oferece. No que se da ao processo de extração de informações, optou-se por notas escritas, onde o analista (os membros da equipe) toma nota de todo o procedimento que foi executado.</p>
 
 
-<h3>🎭 Historytelling</h3>
+<h3>🎭 Storytelling</h3>
 
 <p align="justify">Técnica que se baseia na utilização de histórias em grupos de pessoas, incluindo organizações, como um método de comunicação para que os envolvidos possam compartilhar conhecimento.</p>
 
