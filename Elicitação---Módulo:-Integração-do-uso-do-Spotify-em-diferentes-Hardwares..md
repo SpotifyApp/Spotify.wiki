@@ -58,6 +58,7 @@ Visualizar dispositivos disponíveis.    |   |   | X  |
 Oferecer instruções para conexão com outros dispositivos.    |   |   | X  | 
 Escolher dispositivo disponível para reprodução.    |   |   | X  | 
 Mostrar música que esta sendo reproduzida em outros dispositivos. |   |   |  X |
+Mostrar dispositivo que esta com reprodução ativa.    | X |   |  | 
 
 ----
 <h2>5. Priorização dos Requisitos. </h2>
