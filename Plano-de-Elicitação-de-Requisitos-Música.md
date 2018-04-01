@@ -55,7 +55,6 @@ Optou-se por utilizar as técnicas de Observação  e Historytelling para a elic
 <p align="justify">A observação é uma técnica que possibilita observar, no próprio ambiente no qual o software será implementado, as tarefas sendo executadas pelos interessados, sem interferir no ambiente. Obtém-se os requisitos com base nas tarefas realizadas pelos interessados.</p>
 <p align="justify">Foi decidido que cada membro da equipe iria levantar os requisitos do tema que cada um ficou, fazendo uma observação participativa como usuário dos serviços que o Spotify oferece. No que se da ao processo de extração de informações, optou-se por notas escritas, onde o analista (os membros da equipe) toma nota de todo o procedimento que foi executado.</p>
 
-<video src="https://www.youtube.com/watch?v=8_oE-iQeFeE" width="320" height="200" controls preload></video>
 
 <h3>🎭 Historytelling</h3>
 
