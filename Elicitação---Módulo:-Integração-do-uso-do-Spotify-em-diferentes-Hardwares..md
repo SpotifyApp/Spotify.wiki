@@ -52,6 +52,10 @@ Data | Responsável | Versão| Mudança realizada|
 ----
 <h2>4. Elicitação dos Requisitos.</h2>
 
+Requisito | Observação 1 | Observação 2 | Análise de Protocolo 1|
+:--------- | :------:| :--------:| :------------ |
+Visualizar dispositivos disponíveis    |   |   |   |  <b>X</b> |
+Oferecer instruções para conexão com outros dispositivos    |   |   |   | <b>X</b> |
 
 ----
 <h2>5. Priorização dos Requisitos. </h2>
