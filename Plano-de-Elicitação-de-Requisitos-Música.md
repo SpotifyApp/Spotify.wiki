@@ -11,7 +11,7 @@ Data | Responsável | Versão| Mudança realizada|
 
 <h2> 🎧 Objetivo </h2>
 
-Esse documento tem como objetivo apresentar as técnicas aplicadas no levantamento de requisitos da parte de música do spotify. As técnicas utilizadas foram: __Observação participativa__ e __Historytelling__.
+<p align="justify">Esse documento tem como objetivo apresentar as técnicas aplicadas no levantamento de requisitos da parte de música do spotify, focando também na rastreabilidade, afim de identificar a fonte do levantamento dos requisitos e a base para tomada de decisões. As técnicas utilizadas foram: Observação participativa e Historytelling.</p>
 
 <h3> ℹ️ Universo de informação </h3>
 
@@ -24,13 +24,6 @@ As informações foram obtidas a partir das seguintes fontes:
   <li>HistoryTelling</li>
 </ul>
 
-<h2>🎧 Plano de elicitação</h2>
-
-Optou-se por utilizar as técnicas de Observação  e Historytelling para a elicitação dos requisitos relacionados à área de músicas do spotify. Logo abaixo apresentamos uma breve descrição de cada um. 
-
-<h3>🔍 Observação Participativa</h3>
-
-<p align="justify">A observação é uma técnica que possibilita observar, no próprio ambiente no qual o software será implementado, as tarefas sendo executadas pelos interessados, sem interferir no ambiente. Obtém-se os requisitos com base nas tarefas realizadas pelos interessados.</p><br/>
 Como uma forma de manter a rastreabilidade, foi feito um vídeo no qual foi gravado um usuário (Eduardo Júnio), utilizando o aplicativo do spotify, a partir dai, foram identificados alguns requisitos que são listados abaixo.
  
 * Músicas regionais
@@ -52,7 +45,18 @@ Como uma forma de manter a rastreabilidade, foi feito um vídeo no qual foi grav
 * Playlists Fresh finds: playlist de artistas independentes e emergentes
 * Salvar músicas 
 
+<h2>🎧 Plano de elicitação</h2>
 
+Optou-se por utilizar as técnicas de Observação  e Historytelling para a elicitação dos requisitos relacionados à área de músicas do spotify. Logo abaixo apresentamos uma breve descrição de cada um. 
+
+<h3>🔍 Observação Participativa</h3>
+
+<p align="justify">A observação é uma técnica que possibilita observar, no próprio ambiente no qual o software será implementado, as tarefas sendo executadas pelos interessados, sem interferir no ambiente. Obtém-se os requisitos com base nas tarefas realizadas pelos interessados.</p>
+<p align="justify">Foi decidido que cada membro da equipe iria levantar os requisitos do tema que cada um ficou, fazendo uma observação participativa como usuário dos serviços que o Spotify oferece. No que se da ao processo de extração de informações, optou-se por notas escritas, onde o analista (os membros da equipe) toma nota de todo o procedimento que foi executado.</p>
+
+<h3>🎭 Historytelling</h3>
+
+<p align="justify">Técnica que se baseia na utilização de histórias em grupos de pessoas, incluindo organizações, como um método de comunicação para que os envolvidos possam compartilhar conhecimento.</p>
 
 
 
