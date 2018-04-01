@@ -52,6 +52,6 @@ Data | Responsável | Versão| Mudança realizada|
 ----
 <h3>Referências</h3>
 
-* [1][Open Access] Leite, Julio Cesar Sampaio do Prado. Livro Vivo- Engenharia de Requisitos. http://livrodeengenhariaderequisitos.blogspot.com.br/ (ultimo acesso: 01 de Abril de 2018).
-* [2][Open Access] Leite, Julio Cesar Sampaio do Prado. Livro Vivo : Engenharia de Requisitos - Universo de Informações. [Disponível Aqui](http://livrodeengenhariaderequisitos.blogspot.com.br/2007/08/universo-de-informaes.html) Acesso em: 01 de Abril de 2018.
-* [3][Open Access]Leite, Julio Cesar Sampaio do Prado. Livro Vivo- Engenharia de Requisitos - Notas de Aula. http://livrodeengenhariaderequisitos.blogspot.com.br/ (ultimo acesso: 01 de Abril de 2018).
+* [1][Open Access] Leite, Julio Cesar Sampaio do Prado. Livro Vivo- Engenharia de Requisitos. [Disponível Aqui.](http://livrodeengenhariaderequisitos.blogspot.com.br/) Acesso em: 01 de Abril de 2018.
+* [2][Open Access] Leite, Julio Cesar Sampaio do Prado. Livro Vivo : Engenharia de Requisitos - Universo de Informações. [Disponível Aqui.](http://livrodeengenhariaderequisitos.blogspot.com.br/2007/08/universo-de-informaes.html) Acesso em: 01 de Abril de 2018.
+* [3][Open Access]Leite, Julio Cesar Sampaio do Prado. Livro Vivo- Engenharia de Requisitos - Notas de Aula. [Disponível Aqui.](http://livrodeengenhariaderequisitos.blogspot.com.br/) Acesso em: 01 de Abril de 2018.
