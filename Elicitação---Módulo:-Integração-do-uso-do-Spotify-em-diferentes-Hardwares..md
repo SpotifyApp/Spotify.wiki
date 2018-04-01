@@ -1,4 +1,4 @@
-<h1><center>Elicitação - Módulo Integração do uso do Spotify em diferentes Hardwares<\center></h1>
+<h1><center>Elicitação - Módulo: Integração do uso do Spotify em diferentes Hardwares<\center></h1>
 <h3>Histórico de revisão</h3>
 
 Data | Responsável | Versão| Mudança realizada|
