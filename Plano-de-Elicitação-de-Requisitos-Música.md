@@ -64,9 +64,18 @@ Optou-se por utilizar as técnicas de Observação  e Storytelling para a elicit
 <p align="justify">Técnica que se baseia na utilização de histórias em grupos de pessoas, incluindo organizações, como um método de comunicação para que os envolvidos possam compartilhar conhecimento.</p>
 
 * Levantamento do requisito de playlists de músicas nacionais:
-![Playlist nacional](https://github.com/Eduardojvr/Spotify/blob/master/imagens/Historytelling.png)
+![Playlist nacional](https://github.com/Eduardojvr/Spotify/blob/master/imagens/Storytelling.png)
+* Levantamento do requisito de Lista de músicas tocadas recentemente
+![](https://github.com/Eduardojvr/Spotify/blob/master/imagens/Storytelling2.png)
 
 <h2>🎧 Moscow (priorização de requisitos)</h2>
+Os requisitos listados abaixo foram obtidos a partir das técnicas de elicitação apresentadas anteriormente. As fontes utilizadas (vídeos gravados durante o uso e notas de observações) podem ser consultadas pelos links abaixo:
+
+* [Vídeo 1](https://drive.google.com/file/d/1l0ILESr0eqIFpkVe3f_hj40S1ddDWYlA/view?usp=sharing)   usuário: Eduardo Júnio
+* [Vídeo 2](https://drive.google.com/file/d/1z-rNnR9AMhnldRHwbET9_CyxZu6q2a_D/view?usp=sharing)   usuário: Eduardo Júnio
+* [Vídeo 3](https://drive.google.com/file/d/1Fl7jqGZEs_r-sRK8oC17i6PB8Jp3cFa0/view?usp=sharing)   usuário: Eduardo Júnio
+* [Vídeo 4]()   usuário: Amanda Bezerra
+* [Anotações](https://docs.google.com/document/d/129LlsqpO-hPirJ2psny-A67Ms2avZkXURgtzK77imz8/edit?usp=sharing)
 
 Must(deve ter)|Should(deveria ter)|Could(poderia ter)|Would(seria legal ter)
 --------- | ------| --------| ------------ |
