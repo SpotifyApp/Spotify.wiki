@@ -55,6 +55,9 @@ Optou-se por utilizar as técnicas de Observação  e Storytelling para a elicit
 <p align="justify">A observação é uma técnica que possibilita observar, no próprio ambiente no qual o software será implementado, as tarefas sendo executadas pelos interessados, sem interferir no ambiente. Obtém-se os requisitos com base nas tarefas realizadas pelos interessados.</p>
 <p align="justify">Foi decidido que cada membro da equipe iria levantar os requisitos do tema que cada um ficou, fazendo uma observação participativa como usuário dos serviços que o Spotify oferece. No que se da ao processo de extração de informações, optou-se por notas escritas, onde o analista (os membros da equipe) toma nota de todo o procedimento que foi executado.</p>
 
+* [Anotações](https://docs.google.com/document/d/129LlsqpO-hPirJ2psny-A67Ms2avZkXURgtzK77imz8/edit)
+
+
 
 <h3>🎭 Storytelling</h3>
 
