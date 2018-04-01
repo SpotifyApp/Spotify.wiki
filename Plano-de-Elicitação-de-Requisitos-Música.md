@@ -34,6 +34,7 @@ Como uma forma de manter a rastreabilidade, foi feito um vídeo no qual foi grav
 * Top virais global
 * Novidade da semana
 * Podcasts de músicas
+* Playlists nacionais
 * Informações sobre músicas
 * Álbuns
 * Daily music: playlists automáticas que vão se formando e adaptando a medida que os gostos mudam.
