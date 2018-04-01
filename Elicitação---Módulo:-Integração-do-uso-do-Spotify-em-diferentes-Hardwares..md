@@ -6,11 +6,11 @@ Data | Responsável | Versão| Mudança realizada|
 01/04/2018    | Lucas Filipe |   1.0   |  Construção do corpo do documento.   |
 01/04/2018    | Lucas Filipe |   1.1   | Preenchimento de Conceitos e metodologia realizada para elicitação.  |
 
-<h3> Introdução </h3>
+<h2> 1.Introdução </h2>
 <p> A palavra Elicitar significa : <i>descobrir, tornar explicito, obter o máximo de informações para o conhecimento do objetivo em questão</i>. De acordo com Júlio Leite em Livro Vivo:Engenharia de Requisitos[1]: "Dentro da engenharia de requisitos cabe a Elicitação a tarefa de identificar os fatos que compõe os requisitos do sistema, de forma a prover o mais correto e mais completo entendimento do que é demandado daquele software." As tarefas que compõe a Elicitação são: Identificação das fontes de informação dentro do Universo de Informações(UdI), emprego de técnicas de coletas de fatos e plano de comunicação.  </p>
 
 ----
-<h3> Universo de informação(UdI) </h3>
+<h2> 2.Universo de informação(UdI) </h2>
 <p> De Acordo com Leite,José[2] o universo de informação é onde contém todas as fontes de informação que vamos utilizar na elicitação.</p>
 <p>As fontes de informações utilizadas para a realização dessa elicitação foram:</br>
 
@@ -30,7 +30,7 @@ Data | Responsável | Versão| Mudança realizada|
 </p>
 
 ----
-<h3>Técnicas de Coleta de Dados(Elicitação)</h3>
+<h2>Técnicas de Coleta de Dados(Elicitação)</h2>
 <p>De acordo com José Leite[3], cabe ao engenheiro de requisitos selecionar as técnicas a serem utilizadas bem como o esquema de integração entre elas de acordo com o Universo de Informações(Contexto). No desenvolvimento da elicitação de requisitos de integração do Spotify foram utliizadas as seguintes técnicas:  </p>
 
 <h3>Observação</h3>
@@ -41,7 +41,6 @@ Data | Responsável | Versão| Mudança realizada|
 * [Observação 1 - Integração Ipad e WebBrowser.](https://www.youtube.com/watch?v=xC-69a_j0A8)
 * [Observação 2 - Integração PlayStation4 e Celular.] 
 
-----
 <h3>Análise de Protocolo</h3>
 <p> Técnica que analisa o trabalho/uso de determinada pessoa, através da verbalização no ato da execução da tarefa, ou através da verbalização detalhada de um trabalho que já foi feito, o objetivo dessa técnica de coleta de dados é procurar estabelecer o raciocínio do usuário enquanto executa uma determinada tarefa facilitando a obteção de fatos não facilmente observáveis visto que todos os atos são verbalizados. Para melhor aproveitamento das fontes de informações foi decidido fazer uma análise de protocolo do perfeito uso do Spotify alternando entre os dois dispositivos distintos( celular e computador), para melhor extração de informações a análise de protocolo foi registrada em vídeo(link abaixo).
 </p>
@@ -49,6 +48,13 @@ Data | Responsável | Versão| Mudança realizada|
 
 * [Análise de Protocolo - Integração do Celular Android e WebBrowser.](https://www.youtube.com/watch?v=6IyXEV9J0TQ)
 
+
+----
+<h2>4. Elicitação dos Requisitos.</h2>
+----
+
+----
+<h2>5. Priorização dos Requisitos. </h2>
 ----
 <h3>Referências</h3>
 
