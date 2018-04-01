@@ -17,5 +17,5 @@
   1. [Elicitação de requisitos de usuário](https://github.com/Eduardojvr/Spotify/wiki/Plano-de-elicita%C3%A7%C3%A3o-de-requisitos)
   2. [Elicitação de requisitos de marketing](https://github.com/Eduardojvr/Spotify/wiki/Plano-de-Elicita%C3%A7%C3%A3o-de-Requisitos-de-Marketing)
   3. [Elicitação de requisitos de monetização](https://github.com/Eduardojvr/Spotify/wiki/Elicita%C3%A7%C3%A3o-de-requisitos-de-monetiza%C3%A7%C3%A3o)
-  4. [Elicitação de requisitos de Músicas]()
+  4. [Elicitação de requisitos de Músicas](https://github.com/Eduardojvr/Spotify/wiki/Plano-de-Elicita%C3%A7%C3%A3o-de-Requisitos-M%C3%BAsica)
 
