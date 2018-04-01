@@ -58,7 +58,7 @@ Optou-se por utilizar as técnicas de Observação  e Historytelling para a elic
 
 <p align="justify">Técnica que se baseia na utilização de histórias em grupos de pessoas, incluindo organizações, como um método de comunicação para que os envolvidos possam compartilhar conhecimento.</p>
 
-
+![Playlist nacional](https://github.com/Eduardojvr/Spotify/blob/master/imagens/Historytelling.png)
 
 
 
