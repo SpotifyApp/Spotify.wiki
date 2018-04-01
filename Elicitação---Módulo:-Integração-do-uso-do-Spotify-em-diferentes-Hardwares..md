@@ -33,7 +33,7 @@ Data | Responsável | Versão| Mudança realizada|
 <h2>3.Técnicas de Coleta de Dados</h2>
 <p>De acordo com José Leite[3], cabe ao engenheiro de requisitos selecionar as técnicas a serem utilizadas bem como o esquema de integração entre elas de acordo com o Universo de Informações(Contexto). No desenvolvimento da elicitação de requisitos de integração do Spotify foram utliizadas as seguintes técnicas:  </p>
 
-<h3>Observação</h3>
+<h3>3.1 Observação</h3>
 <p>Técnica no qual o engenheiro de requisitos estabelece uma posição passiva dentro do universo de informações observando ambiente onde vai acontecer/acontece o uso do software, permitindo uma percepção aprimorada dos objetos, processos e linguagem do ambiente e no caso de reengenharia: uso do software. Para elicitação de requisitos de integração foi realizada duas observações que foram registradas em vídeo(links abaixo), no primeiro vídeo acontece a observação da tentativa/realização da integração de uso do Spotify nos dispositivos Ipad e PC, no segundo a tentativa/realização da integração do uso do Spotify nos dispositivos Playstation 4 e Celular Android. 
 </p>
 </br>
@@ -41,7 +41,7 @@ Data | Responsável | Versão| Mudança realizada|
 * [Observação 1 - Integração Ipad e WebBrowser.](https://www.youtube.com/watch?v=xC-69a_j0A8)
 * [Observação 2 - Integração PlayStation4 e Celular.] 
 
-<h3>Análise de Protocolo</h3>
+<h3>3.2 Análise de Protocolo</h3>
 <p> Técnica que analisa o trabalho/uso de determinada pessoa, através da verbalização no ato da execução da tarefa, ou através da verbalização detalhada de um trabalho que já foi feito, o objetivo dessa técnica de coleta de dados é procurar estabelecer o raciocínio do usuário enquanto executa uma determinada tarefa facilitando a obteção de fatos não facilmente observáveis visto que todos os atos são verbalizados. Para melhor aproveitamento das fontes de informações foi decidido fazer uma análise de protocolo do perfeito uso do Spotify alternando entre os dois dispositivos distintos( celular e computador), para melhor extração de informações a análise de protocolo foi registrada em vídeo(link abaixo).
 </p>
 </br>
