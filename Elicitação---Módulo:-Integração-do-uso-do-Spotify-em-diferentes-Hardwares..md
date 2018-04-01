@@ -30,7 +30,7 @@ Data | Responsável | Versão| Mudança realizada|
 </p>
 
 ----
-<h2>Técnicas de Coleta de Dados(Elicitação)</h2>
+<h2>3.Técnicas de Coleta de Dados</h2>
 <p>De acordo com José Leite[3], cabe ao engenheiro de requisitos selecionar as técnicas a serem utilizadas bem como o esquema de integração entre elas de acordo com o Universo de Informações(Contexto). No desenvolvimento da elicitação de requisitos de integração do Spotify foram utliizadas as seguintes técnicas:  </p>
 
 <h3>Observação</h3>
@@ -51,7 +51,7 @@ Data | Responsável | Versão| Mudança realizada|
 
 ----
 <h2>4. Elicitação dos Requisitos.</h2>
-----
+
 
 ----
 <h2>5. Priorização dos Requisitos. </h2>
