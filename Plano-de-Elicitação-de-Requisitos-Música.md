@@ -65,7 +65,7 @@ Optou-se por utilizar as técnicas de Observação  e Storytelling para a elicit
 
 <h2>🎧 Moscow (priorização de requisitos)</h2>
 
-Must (deve ter)|Should (deveria ter)|Could (poderia ter)|Would (seria legal ter)
+Must(deve ter)|Should(deveria ter)|Could(poderia ter)|Would(seria legal ter)
 --------- | ------| --------| ------------ |
 Playlist de músicas|Lista de músicas tocadas recentemente |Rádio de músicas |Recomendações de músicas   |
 Músicas regionais|Novidade da semana|Daily music|Playlists Fresh finds: playlist de artistas independentes e emergentes|
