@@ -5,6 +5,7 @@ Data | Responsável | Versão| Mudança realizada|
 :--------- | :------:| :--------:| :------------ |
 29/03/2018     | Renato Valério |   1.0   |  Primeira versão do plano de elicitação   |
 01/04/2018     | Renato Valério |   1.1   |  Inserção da observação Participativa   |
+01/04/2018     | Renato Valério |   1.2  |  Inserção da Storytelling   |
 
 
 <h3> Introdução </h3>
