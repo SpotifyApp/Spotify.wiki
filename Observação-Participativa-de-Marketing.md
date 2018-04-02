@@ -31,7 +31,7 @@ Data | Responsável | Versão| Mudança realizada|
   >* De acordo com observações percebe-se que o Spotify usa mecanismos de atração ao usuário, tendo planos de uso para o mesmo aplicativo, e possuindo um plano geral, que todos os usuários tem acesso.  
   >* Atrativos como período de testes grátis para o plano principal 
   >* Modelo de negócios baseado no plano de marketing "Freemium"
-  >* Modelo do tipo "all yu can eat"
+  >* Modelo do tipo "all you can eat"
   >* modelo de negócios “ Freemium ” incentiva a adesão do Plano pago
   >* integração com redes socias
   >* Facebook
