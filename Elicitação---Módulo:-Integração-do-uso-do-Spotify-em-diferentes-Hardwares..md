@@ -53,7 +53,7 @@ Data | Responsável | Versão| Mudança realizada|
 <h2>4. Elicitação dos Requisitos.</h2>
 
 Requisito | Observação 1 | Observação 2 | Análise de Protocolo 1|
-:--------- | :------:| :--------:| :------------ |
+:--------- | :------:| :--------:| :------------: |
 Listar dispositivos disponíveis.    | X | X |  |  
 Alertar sobre reprodução de música ativa em outros dispositivos logados com o mesma conta.    | X |   |  | 
 Visualizar informações de reprodução em outros dispositivos logados  com a mesma conta.    | X | X |   | 
