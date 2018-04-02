@@ -73,7 +73,7 @@ R13 - Listar preferencialmente músicas e playlists mais compatíveis com o disp
 ----
 <h2>5. Priorização dos Requisitos. </h2>
 
-[Planilha detalhada de priorização com suas devidas justificativas.](https://docs.google.com/spreadsheets/d/1d0P6WYdMjdwabzobO2R6jwYwohe8vP4p1V9a5Pcw4wQ/edit#gid=0)
+[Planilha detalhada de priorização com suas devidas justificativas.](https://drive.google.com/open?id=1d0P6WYdMjdwabzobO2R6jwYwohe8vP4p1V9a5Pcw4wQ)
 
 Must(deve ter)|Should(deveria ter)  |Could(poderia ter)  |Would(seria legal ter)|
 :----------------: | :---------------:| :------------------:| :----------------------: |
