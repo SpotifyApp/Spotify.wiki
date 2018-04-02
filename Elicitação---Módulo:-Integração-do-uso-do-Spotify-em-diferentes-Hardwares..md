@@ -54,11 +54,21 @@ Data | Responsável | Versão| Mudança realizada|
 
 Requisito | Observação 1 | Observação 2 | Análise de Protocolo 1|
 :--------- | :------:| :--------:| :------------ |
-Visualizar dispositivos disponíveis.    |   |   | X  |  
-Oferecer instruções para conexão com outros dispositivos.    |   |   | X  | 
-Escolher dispositivo disponível para reprodução.    |   |   | X  | 
+Listar dispositivos disponíveis.    | X | X |  |  
+Alertar sobre reprodução de música ativa em outros dispositivos logados com o mesma conta.    | X |   |  | 
+Visualizar informações de reprodução em outros dispositivos logados  com a mesma conta.    | X | X |   | 
+Controlar reprodução em outros dispositivos logados com o mesmo usuário.    | X | X | X | 
 Mostrar música que esta sendo reproduzida em outros dispositivos. |   |   |  X |
+Selecionar músicas/playlists para reprodução em dispositivo ativo através de outro dispositivo logado na mesma conta. | X | X | X |
+Controlar volume de dispositivo com reprodução ativa através do aplicativo logado na mesma conta em outro dispositivo. | X | X | X |
+Controlar volume de dispositivo com reprodução ativa através de controles de volume do hardware de outro dispositivo logado com a mesma conta. | X | X | | 
+Trazer reprodução ativa de um dispositivo para outro logado na mesma conta. | X | X |  |
+Listar dispositivos ativos para reprodução conectados pela mesma rede wi-fi. | | | X |
+Possibilitar login através de outro dispositivo já logado que esteja na mesma rede wi-fi. | | | X |
+Conectar conta do SPotify com conta da PSN. | | | X |
 Mostrar dispositivo que esta com reprodução ativa.    | X |   |  | 
+Reproduzir música enquanto jogo estiver sendo executado | | | X |
+Listar preferencialmente músicas e playlists mais compatíveis com o dispositivo logado. | | | X |
 
 ----
 <h2>5. Priorização dos Requisitos. </h2>
