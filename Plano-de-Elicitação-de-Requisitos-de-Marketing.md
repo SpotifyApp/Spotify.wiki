@@ -4,6 +4,8 @@
 Data | Responsável | Versão| Mudança realizada|
 :--------- | :------:| :--------:| :------------ |
 29/03/2018     | Renato Valério |   1.0   |  Primeira versão do plano de elicitação   |
+01/04/2018     | Renato Valério |   1.1   |  Inserção da observação Participativa   |
+
 
 <h3> Introdução </h3>
 <p> Este Documento foi desenvolvido para elicitar os requisitos e o planejamento do Spotify, para a diciplina de Requisitos de Software, focando na parte de Marketing e o contexto que a envolve, tanto na parte mobile como em desktop, focando na multiplataforma.  </p>
@@ -68,7 +70,7 @@ Foi decidido que cada membro da equipe iria levantar os requisitos do tema que c
 </p>
 </br>
 
-* [Observação Participativa](https://drive.google.com/drive/folders/1GF9c4dhjT17rrCK_lMmfrDX3DaEB3hJo)
+* [Observação Participativa](https://github.com/Eduardojvr/Spotify/wiki/Observa%C3%A7%C3%A3o-Participativa-de-Marketing)
 
 ----
 <h3>Storytelling</h3>
