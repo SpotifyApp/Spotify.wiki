@@ -74,7 +74,10 @@ Os requisitos listados abaixo foram obtidos a partir das técnicas de elicitaç�
 * [Vídeo 1](https://drive.google.com/file/d/1l0ILESr0eqIFpkVe3f_hj40S1ddDWYlA/view?usp=sharing)   usuário: Eduardo Júnio
 * [Vídeo 2](https://drive.google.com/file/d/1z-rNnR9AMhnldRHwbET9_CyxZu6q2a_D/view?usp=sharing)   usuário: Eduardo Júnio
 * [Vídeo 3](https://drive.google.com/file/d/1Fl7jqGZEs_r-sRK8oC17i6PB8Jp3cFa0/view?usp=sharing)   usuário: Eduardo Júnio
-* [Vídeo 4]()   usuário: Amanda Bezerra
+* [Vídeo 4](https://drive.google.com/file/d/1YHDNeaHxnrGXXvalCONyQhWbwC_7yZzD/view?usp=sharing)   usuário: Amanda Bezerra
+* [Vídeo 5](https://drive.google.com/file/d/1gN6plUJSxpBbSov-jtO4kGLPV6gdlics/view?usp=sharing)   usuário: Amanda Bezerra
+* [Vídeo 6](https://drive.google.com/file/d/17fyG-f7ILQhvtwx8IK9wbjaSDeDVwtAv/view?usp=sharing)   usuário: Amanda Bezerra
+* [Vídeo 7](https://drive.google.com/file/d/1c8tuJnlvUd9-Y1eiHtXbBZ5OZ35q-Rke/view?usp=sharing)   usuário: Amanda Bezerra
 * [Anotações](https://docs.google.com/document/d/129LlsqpO-hPirJ2psny-A67Ms2avZkXURgtzK77imz8/edit?usp=sharing)
 
 Must(deve ter)|Should(deveria ter)  |Could(poderia ter)  |Would(seria legal ter)|
