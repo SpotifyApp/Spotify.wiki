@@ -4,6 +4,7 @@
 Data | Responsável | Versão| Mudança realizada|
 --------- | ------| --------| ------------ |
 29/03/2018     | Geovanne Saraiva |   1.0   |  Primeira versão do plano de elicitação   |
+02/04/2018     | Geovanne Saraiva |   1.1   |  Segunda versão do plano de elicitação   |
 
 <h3> Introdução </h3>
 Este documento foi desenvolvido para a disciplina de Requisitos em Software, da Universidade de Brasília, no qual o grupo procura elicitar o aplicativo Spotify, que é obter o máximo de informações necessárias para o conhecimento de um objeto. No contexto da engenharia de software, a elicitação de requisitos provê o mais correto e completo entendimento do que é demandado de um determinado software. A análise foi dividida em tópicos, os mesmos são: usuário, marketing,  monetização, música, integração e design.
@@ -85,8 +86,8 @@ Pausar as músicas | Pesquisar músicas pelo nome |  Ver o relatório de informa
 Voltar para música anterior| Mudar o perfil padrão para perfil de artista | Promover sua música | |
 Passar para próxima música|  Escutar música sem usar internet | Atualizar sua foto de perfil, ou do seu álbum | |
 Ajustar o volume de acordo com o seu ambiente| Atualizar sua biografia | Controlar como os fãns te veem no spotify | |
-Editar dados de conta| Atualizar sua foto de perfil, ou do seu álbum | Apagar cache e dados salvos | |
-Cadastro como perfil de artista| Receber royalties pagos pelo aplicativo spotify | | |
+Editar dados de conta| Receber royalties pagos pelo aplicativo spotify | Apagar cache e dados salvos | |
+Cadastro como perfil de artista| | | |
 Postar músicas| | | | 
 Sair da conta| | | | 
 Pesquisar músicas pelo nome| | | |
