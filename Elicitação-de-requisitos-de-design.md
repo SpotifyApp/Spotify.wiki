@@ -8,11 +8,9 @@ Data | Responsável | Versão| Mudança realizada|
 <h3> Introdução </h3>
 <p> Este documento descreve os requisitos de Design e Experiência do Usuário (UX) do Spotify para a diciplina de Requisitos de Software utilizando técnicas de elicitação vistas em sala de aula. </p>
 
-----
 <h3> Objetivo </h3>
 <p>Definir e utilizar técnicas de elecitação mantendo pré-rastreabilidade dos requisitos de Design e Experiência do Usuário (UX) do Spotify. </p>
 
-----
 <h3> Universo de informação </h3>
 <p> As informações foram obtidas a partir das seguintes fontes: </p>
 <ul>
