@@ -46,27 +46,29 @@ Data | Responsável | Versão| Mudança realizada|
 </p>
 </br>
 
-* [Análise de Protocolo - Integração do Celular Android e WebBrowser.](https://www.youtube.com/watch?v=6IyXEV9J0TQ)
+* [Análise de Protocolo 1 - Integração do Celular Android e WebBrowser.](https://www.youtube.com/watch?v=6IyXEV9J0TQ)
 
 
 ----
 <h2>4. Elicitação dos Requisitos.</h2>
 
+Tabela com os requisitos e suas respectivas origens, em caso de dúvida consulte o item 2 deste documento.
+
 Requisito | Observação 1 | Observação 2 | Análise de Protocolo 1|
 :--------- | :------:| :--------:| :------------: |
-R01 - Listar dispositivos disponíveis.    | X | X |  |  
+R01 - Listar dispositivos disponíveis.    | X |  | X |  
 R02 - Alertar sobre reprodução de música ativa em outros dispositivos logados com o mesma conta.    | X |   |  | 
-R03 - Visualizar informações de reprodução em outros dispositivos logados  com a mesma conta.    | X | X |   | 
+R03 - Visualizar informações de reprodução em outros dispositivos logados  com a mesma conta.    | X |  | X | 
 R04 - Controlar reprodução em outros dispositivos logados com o mesmo usuário.    | X | X | X | 
 R05 - Selecionar músicas/playlists para reprodução em dispositivo ativo através de outro dispositivo logado na mesma conta. | X | X | X |
-R06 - Controlar volume de dispositivo com reprodução ativa através do aplicativo logado na mesma conta em outro dispositivo. | X | X | X |
-R07 - Controlar volume de dispositivo com reprodução ativa através de controles de volume do hardware de outro dispositivo logado com a mesma conta. | X | X | | 
-R08 - Trazer reprodução ativa de um dispositivo para outro logado na mesma conta. | X | X |  |
-R09 - Listar dispositivos ativos para reprodução conectados pela mesma rede wi-fi. | | | X |
-R10 - Possibilitar login através de outro dispositivo já logado que esteja na mesma rede wi-fi. | | | X |
-R11 - Conectar conta do SPotify com conta da PSN. | | | X |
-R12 - Reproduzir música enquanto jogo estiver sendo executado | | | X |
-R13 - Listar preferencialmente músicas e playlists mais compatíveis com o dispositivo logado. | | | X |
+R06 - Controlar volume de dispositivo com reprodução ativa através do aplicativo logado na mesma conta em outro dispositivo. | X | X | X | 
+R07 - Controlar volume de dispositivo com reprodução ativa através de controles de volume do hardware de outro dispositivo logado com a mesma conta. | X |  | X | 
+R08 - Trazer reprodução ativa de um dispositivo para outro logado na mesma conta. | X |  | X |
+R09 - Listar dispositivos ativos para reprodução conectados pela mesma rede wi-fi. | | X |  |
+R10 - Possibilitar login através de outro dispositivo já logado que esteja na mesma rede wi-fi. | | X |  |
+R11 - Conectar conta do SPotify com conta da PSN. | | X | |
+R12 - Reproduzir música enquanto jogo estiver sendo executado | | X | |
+R13 - Listar preferencialmente músicas e playlists mais compatíveis com o dispositivo logado. | | X | |
 
 ----
 <h2>5. Priorização dos Requisitos. </h2>
@@ -80,7 +82,7 @@ R08| |     |
 R09|||
 
 -----
-<h3> 6. Referências</h3>
+<h2> 6. Referências</h2>
 
 * [1][Open Access] Leite, Julio Cesar Sampaio do Prado. Livro Vivo- Engenharia de Requisitos. [Disponível Aqui.](http://livrodeengenhariaderequisitos.blogspot.com.br/) Acesso em: 01 de Abril de 2018.
 * [2][Open Access] Leite, Julio Cesar Sampaio do Prado. Livro Vivo : Engenharia de Requisitos - Universo de Informações. [Disponível Aqui.](http://livrodeengenhariaderequisitos.blogspot.com.br/2007/08/universo-de-informaes.html) Acesso em: 01 de Abril de 2018.
