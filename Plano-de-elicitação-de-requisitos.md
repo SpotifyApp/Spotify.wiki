@@ -41,15 +41,10 @@ Por orientação dos professores que estão acompanhando a elicitação dos requ
   * Pausar as músicas.
   * Passar para próxima música. 
   * Voltar para música anterior.
-  * Ouvir playlists oferecidas pelo spotify, divididas em gêneros, como hip-hop, jazz, rock, etc.
-  * Ouvir playlists criadas por outros usuários.
   * Seguir playlists de outros usuários.
   * Curtir músicas.
-  * Criar as próprias playlists.
+  * Criar playlists.
   * Pesquisar músicas pelo nome.
-  * Seguir playlists de outros usuários.
-  * Ouvir a rádio que o spotify oferece, que pode ser de acordo com o gosto individual do usuário, como o daily mix.
-  * Ouvir a rádio que o spotify oferece, de acordo com o gênero de música, como exemplo podemos ouvir a rádio de axé ou de sertanejo.
   * Ver videoclipes.
   * Fazer download das músicas.
   * Escutar música sem usar internet.
@@ -59,12 +54,43 @@ Por orientação dos professores que estão acompanhando a elicitação dos requ
   * Ajustar o volume de acordo com o seu ambiente.
   * Escutar playlists de modo aleatório.
   * Compartilhar álbuns e músicas.
+  * Mudar o perfil padrão para perfil de artista.
 
-<h3>Questionário</h3>
-A criação e divulgação de questionários é uma das formas mais populares de se elicitar requisitos. É uma técnica que proporciona grande flexibilidade, permitindo a obtenção de informações sobre campos variados do sistema a ser desenvolvido.<br />
-A elaboração do questionário foi feito com foco nas respostas dos usuário, levantando dados sobre a diversidade do público e entendendo como funciona o relacionamento com o sistema, por meio deste é possível avaliar pontos positivos e negativos da experiência de usuário.  
+<h3>Introspecção</h3>
+Consiste em entender quais propriedades o sistema deve possuir para ser um sucesso, deve-se imaginar o que o usuário gostaria, se lhe tivesse dado uma respectiva tarefa, neste caso será analisado o usuário padrão e artista do aplicativo spotify. <br />
+<h4>Relato de introspecção: comportamento de usuário artista logado</h4>
+<h5>Relator:</h5>Geovanne Santos <br />
+1. Atualizar sua biografia. <br />
+2. Compartilhar suas playlists. <br />
+3. Promover sua música. <br />
+4. Controlar como os fãns te veem no spotify. <br />
+5. Ver uma série de gráficos, com dados de como suas músicas estão sendo ouvidas pelos usuários, como estão descobrindo e ouvindo suas músicas, estas informações podem te ajudar a promover campanhas, fazer novas músicas e planejar novas rotas pra uma futura turnê. <br />
+6. Atualizar sua foto de perfil, ou do seu álbum.<br />
+7. Controlar a música na parte superior do perfil do artista. É uma ótima maneira de informar aos fãs sobre uma faixa em que você participa, anunciar sua próxima turnê, exibir uma nova playlist. Escolha qualquer faixa, álbum ou lista de reprodução e adicione uma imagem legal dos bastidores e uma breve mensagem sobre por que você adora isso. <br />
+8. Permitir o artista colocar os locais onde serão feitos os shows, no próprio profile.
+ 
+<h2>🎧 Moscow (priorização de requisitos)</h2>
+Os requisitos listados abaixo foram obtidos a partir das técnicas de elicitação apresentadas anteriormente. As fontes utilizadas (vídeos gravados durante o uso e notas de observações) podem ser consultadas pelos links abaixo:
 
-O questionário e os dados do mesmo podem ser vistos neste link [Questionário](https://docs.google.com/forms/d/1Srb41W_1JjrjPsUDz_KMHgNAG_lse2cGDSKjv-AEoNY/edit).
+* [Vídeo 1](https://drive.google.com/file/d/1l0ILESr0eqIFpkVe3f_hj40S1ddDWYlA/view?usp=sharing)   usuário: Eduardo Júnio
+* [Vídeo 2](https://drive.google.com/file/d/1z-rNnR9AMhnldRHwbET9_CyxZu6q2a_D/view?usp=sharing)   usuário: Eduardo Júnio
+* [Vídeo 3](https://drive.google.com/file/d/1Fl7jqGZEs_r-sRK8oC17i6PB8Jp3cFa0/view?usp=sharing)   usuário: Eduardo Júnio
+* [Vídeo 4]()   usuário: Amanda Bezerra
 
+Must(deve ter)|Should(deveria ter)  |Could(poderia ter)  |Would(seria legal ter)|
+---------------- | ---------------| ------------------| ---------------------- |
+Cadastro como perfil de usuário padrão | Ver o relatório de informações sobre suas músicas  | Permitir o artista colocar os locais onde serão feitos os shows | Compartilhar álbuns e músicas |
+Adquirir o plano premium e planos promocionais| Criar playlists | Fazer download das músicas| Permitir o artista colocar os locais onde serão feitos os shows |
+Pausar as músicas | Pesquisar músicas pelo nome |  Ver o relatório de informações sobre suas músicas e seus respectivos álbuns | Controlar a música na parte superior do perfil do artista |
+Voltar para música anterior| Mudar o perfil padrão para perfil de artista | Promover sua música | |
+Passar para próxima música|  Escutar música sem usar internet | Atualizar sua foto de perfil, ou do seu álbum | |
+Ajustar o volume de acordo com o seu ambiente| Atualizar sua biografia | Controlar como os fãns te veem no spotify | |
+Editar dados de conta| Atualizar sua foto de perfil, ou do seu álbum | Apagar cache e dados salvos | |
+Cadastro como perfil de artista| Receber royalties pagos pelo aplicativo spotify | | |
+Postar músicas| | | | 
+Sair da conta| | | | 
+Pesquisar músicas pelo nome| | | |
 
-
+<h2> Bibliografia </h2>
+- Anguera, Metodologia de la observación en las Ciencias Humanas, 1985. <br />
+- https://artists.spotify.com/guide/spotify-for-artists<br />
