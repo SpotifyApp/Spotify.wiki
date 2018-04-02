@@ -75,11 +75,11 @@ R13 - Listar preferencialmente músicas e playlists mais compatíveis com o disp
 
 Must(deve ter)|Should(deveria ter)  |Could(poderia ter)  |Would(seria legal ter)|
 :----------------: | :---------------:| :------------------:| :----------------------: |
-R01    |R04   |R06 |R11
-R02 |R05 |R07 | R10
-R03| R12| |R13|
-R08| |     |
-R09|||
+R01    |R03   |R06 |R11
+R02 |R04 |R07 | R10
+R08| R05| |R13|
+R09| R12|     |
+
 
 -----
 <h2> 6. Referências</h2>
