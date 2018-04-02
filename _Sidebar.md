@@ -1,4 +1,4 @@
-<a align="center"> ![Spotify.](https://github.com/Eduardojvr/Requisitos_Spotify/blob/master/imagens/009-spotify.png) </a>
+<p align="center"> ![Spotify.](https://github.com/Eduardojvr/Requisitos_Spotify/blob/master/imagens/009-spotify.png) </p>
 
 ### 📜 Artefatos
 ----
