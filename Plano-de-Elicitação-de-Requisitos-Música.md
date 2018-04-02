@@ -79,10 +79,10 @@ Os requisitos listados abaixo foram obtidos a partir das técnicas de elicitaç�
 
 Must(deve ter)|Should(deveria ter)|Could(poderia ter)|Would(seria legal ter)
 --------- | ------| --------| ------------ |
-Playlist de músicas|Lista de músicas tocadas recentemente |Rádio de músicas |Recomendações de músicas   |
+Playlist de músicas|Lista de músicas tocadas recentemente |Rádio de músicas |Recomendações de músicas|
 Músicas regionais|Novidade da semana|Daily music|Playlists Fresh finds: playlist de artistas independentes e emergentes|
 Informações sobre músicas|Top virais do país|Top 50 mais tocadas no mundo|Autoplay|
-Playlists nacionais|Top virais global|Top 50 nacionais mais tocadas| Podcasts de músicas|
+Playlists nacionais|Top virais global|Top 50 nacionais mais tocadas|Podcasts de músicas|
 Salvar músicas|||
 Álbuns|||
 
