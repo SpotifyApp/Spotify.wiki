@@ -5,6 +5,7 @@ Data | Responsável | Versão| Mudança realizada|
 --------- | ------| --------| ------------ |
 29/03/2018     | Geovanne Saraiva |   1.0   |  Primeira versão do plano de elicitação   |
 02/04/2018     | Geovanne Saraiva |   1.1   |  Segunda versão do plano de elicitação   |
+03/04/2018     | Geovanne Saraiva |   1.2   |  Terceira versão do plano de elicitação   |
 
 <h3> Introdução </h3>
 Este documento foi desenvolvido para a disciplina de Requisitos em Software, da Universidade de Brasília, no qual o grupo procura elicitar o aplicativo Spotify, que é obter o máximo de informações necessárias para o conhecimento de um objeto. No contexto da engenharia de software, a elicitação de requisitos provê o mais correto e completo entendimento do que é demandado de um determinado software. A análise foi dividida em tópicos, os mesmos são: usuário, marketing,  monetização, música, integração e design.
@@ -63,7 +64,7 @@ Por orientação dos professores que estão acompanhando a elicitação dos requ
 <h3>Introspecção</h3>
 Consiste em entender quais propriedades o sistema deve possuir para ser um sucesso, deve-se imaginar o que o usuário gostaria, se lhe tivesse dado uma respectiva tarefa, neste caso será analisado o usuário padrão e artista do aplicativo spotify. <br />
 <h4>Relato de introspecção: comportamento de usuário artista logado</h4>
-<h5>Relator:</h5>Geovanne Santos <br />
+<h5>Relator: Geovanne Santos</h5>
 1. Atualizar sua biografia. <br />
 2. Compartilhar suas playlists. <br />
 3. Promover sua música. <br />
@@ -80,6 +81,19 @@ Os requisitos listados abaixo foram obtidos a partir das técnicas de elicitaç�
 * [Vídeo 2](https://drive.google.com/file/d/1z-rNnR9AMhnldRHwbET9_CyxZu6q2a_D/view?usp=sharing)   usuário: Eduardo Júnio
 * [Vídeo 3](https://drive.google.com/file/d/1Fl7jqGZEs_r-sRK8oC17i6PB8Jp3cFa0/view?usp=sharing)   usuário: Eduardo Júnio
 * [Vídeo 4]()   usuário: Amanda Bezerra
+<h5>Explicação de como foi avaliado os requisitos em: must, should, could, would.</h5>
+<p>
+- Must: O que acontece se esse requisito não for atendido? ”Se a resposta for cancelar o projeto então deve se usar o must, não é possível entregar na data prevista sem isso, Inseguro sem isso.
+</p>
+<p>
+- Should: Importante, mas não vital, pode ser doloroso deixar de fora, mas a solução ainda é viável.
+</p>
+<p>
+- Could: Os requisitos rotulados como Could são desejáveis, mas não necessários, e podem melhorar a experiência do usuário ou a satisfação do cliente por um pequeno custo de desenvolvimento. Estes serão tipicamente incluídos se o tempo e os recursos permitirem..
+</p>
+<p>
+- Would: Requisitos rotulados como Would terão que ser acordados pelas partes interessadas como os itens menos críticos e de menor retorno, ou não são apropriados naquele momento. Como resultado, os requisitos não serão planejados no cronograma do próximo timebox de entrega. Os requisitos não serão eliminados ou reconsiderados para inclusão em um timebox posterior..
+</p>
 <h5>A primeira tabela de priorização foi avaliada pelo relator: Geovanne Santos</h5>
 
 Requisitos|Must(deve ter)|Should(deveria ter)  |Could(poderia ter)  |Would(seria legal ter)|
@@ -158,3 +172,4 @@ Colocar os locais onde serão feitos os shows| | | | |
 <h2> Bibliografia </h2>
 - Anguera, Metodologia de la observación en las Ciencias Humanas, 1985. <br />
 - https://artists.spotify.com/guide/spotify-for-artists<br />
+- McIntyre, John (October 20, 2016). "Moscow or Kano - how do you prioritize?
