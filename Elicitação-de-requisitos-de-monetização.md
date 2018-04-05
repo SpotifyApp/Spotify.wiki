@@ -8,19 +8,21 @@ Data | Responsável | Versão| Mudança realizada|
 ### storytelling
 <img src="storytelling.jpg" alt="storytelling">
 
-### etnografia
+### introspecção
 
-Como pode se observar no storytelling há três tipos de Grupos sociais que o spotify vai tratar:
+Como pode se observar no storytelling há três tipos publico alvo que o spotify vai tratar:
 
-Pessoas que estão dispostas a pagar para mais beneficios: este publico simplesmente tem dinheiro de sobra ou se gostariam de pagar uma assinatura para ter um serviço de qualidade.
+Pessoas que estão dispostas a pagar para mais benefícios: este publico simplesmente tem dinheiro de sobra ou se gostariam de pagar uma assinatura para ter um serviço de qualidade.
 
-Universitarios: muitos deles tem que trabalhar para poder pagar a universidade e quase não sobra dinheiro para ele mesmo.Visto que é possivel comprovar se a pessoa é universitária ou não e pela maioria serem jovens são possiveis clientes.Então para atrair este tipo de cliente podemos cobrar menos em cima da mensalidade.
+Universitários: muitos deles tem que trabalhar para poder pagar a universidade e quase não sobra dinheiro para ele mesmo.Visto que é possível comprovar se a pessoa é universitária ou não e pela maioria serem jovens são possiveis clientes.Então para atrair este tipo de cliente podemos cobrar menos em cima da mensalidade.
 
-Pessoas que não estão dispostas a pagar para mais beneficios ou não podem: eles irão utilizar uma versão com menos recursos e para gerar lucro a empresa e encorajar a comprarem a versão com mais recursos eles irão ver propagandas.
+Pessoas que não estão dispostas a pagar para mais benefícios ou não podem: eles irão utilizar uma versão com menos recursos e para gerar lucro a empresa e encorajar a comprarem a versão com mais recursos eles irão ver propagandas.
 
 
 ### MoSCoW
 
 Must | Should | Could| Would|
 :--------- | :------:| :--------:| :------------ |
-versão paga com mais beneficios   | versão gratuita com limitações  |   desconto para universitarios   |    |
+versão paga com mais benefícios   | versão gratuita com limitações  |   desconto para universitarios   |  seguir usuario  |
+adicionar amigos | | | |
+compartilhar musicas | | | |
