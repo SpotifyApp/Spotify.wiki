@@ -36,6 +36,7 @@ Por orientação dos professores que estão acompanhando a elicitação dos requ
   * Postar músicas  
   * Receber royalties pagos pelo aplicativo spotify
   * Ver o relatório de informações sobre suas músicas e seus respectivos álbuns, um feedback que mostra a frequência com que os álbuns são acessados.
+  * Verificar se o perfil de artista realmente pertence ao artista. 
 
 * Perfil de usuário padrão
   * Cadastro como perfil de usuário padrão
@@ -130,6 +131,7 @@ Promover sua música| | | | |
 Atualizar sua foto de perfil, ou do seu álbum.| | | | |
 Controlar a música na parte superior do perfil do artista| | | | |
 Colocar os locais onde serão feitos os shows| | | | |
+Verificar se o perfil de artista realmente pertence ao artista| | | | |
 
 <h5>A segunda tabela de priorização foi avaliada pelo grupo do spotify</h5>
 
