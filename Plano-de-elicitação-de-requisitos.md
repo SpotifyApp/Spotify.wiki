@@ -46,7 +46,6 @@ Por orientação dos professores que estão acompanhando a elicitação dos requ
   * Voltar para música anterior.
   * Seguir playlists de outros usuários.
   * Seguir amigos para conhecer o que eles ouvem.
-  * Mostrar músicas indisponíveis.
   * Escolher as notificações que deseja receber.
   * Curtir músicas.
   * Criar playlists.
@@ -99,39 +98,38 @@ Os requisitos listados abaixo foram obtidos a partir das técnicas de elicitaç�
 
 Requisitos|Must(deve ter)|Should(deveria ter)  |Could(poderia ter)  |Would(seria legal ter)|
 ---------------- |---------------- | ---------------| ------------------| ---------------------- |
-Cadastro como perfil de artista| | | | |
-Postar músicas| | | | |
-Receber royalties pagos pelo aplicativo spotify| | | | |
-Ver o relatório de informações sobre seus álbuns| | | | |
-Cadastro como perfil de usuário padrão| | | | |
-Adquirir o plano premium e planos promocionais| | | | |
-Pausar as músicas| | | | |
-Passar para próxima música| | | | |
-Seguir playlists de outros usuários| | | | |
-Voltar para música anterior| | | | |
-Seguir playlists de outros usuários| | | | |
-Seguir amigos para conhecer o que eles ouvem| | | | |
-Mostrar músicas indisponíveis| | | | |
-Escolher as notificações que deseja receber| | | | |
-Curtir músicas| | | | |
-Criar playlists| | | | |
-Pesquisar músicas pelo nome| | | | |
-Ver videoclipes| | | | |
-Fazer download das músicas| | | | |
-Ficar em modo offline| | | | |
-Sair da conta| | | | |
-Apagar cache e dados salvos| | | | |
-Editar dados de conta| | | | |
-Ajustar o volume| | | | |
-Escutar playlists de modo aleatório| | | | |
-Compartilhar álbuns e músicas| | | | |
-Mudar o perfil padrão para perfil de artista| | | | |
-Atualizar sua biografia| | | | |
-Promover sua música| | | | |
-Atualizar sua foto de perfil, ou do seu álbum.| | | | |
-Controlar a música na parte superior do perfil do artista| | | | |
-Colocar os locais onde serão feitos os shows| | | | |
-Verificar se o perfil de artista realmente pertence ao artista| | | | |
+Cadastro como perfil de artista| x | | | |
+Postar músicas| x | | | |
+Receber royalties pagos pelo aplicativo spotify| | x | | |
+Ver o relatório de informações sobre seus álbuns| | x | | |
+Cadastro como perfil de usuário padrão| x | | | |
+Adquirir o plano premium e planos promocionais| | x | | |
+Pausar as músicas| x | | | |
+Passar para próxima música| x | | | |
+Seguir playlists de outros usuários| | | x | |
+Voltar para música anterior| x | | | |
+Seguir playlists de outros usuários| | | x | |
+Seguir amigos para conhecer o que eles ouvem| | | x | |
+Escolher as notificações que deseja receber| | | x | |
+Curtir músicas| | | x | |
+Criar playlists| | x | | |
+Pesquisar músicas pelo nome| x | | | |
+Ver videoclipes| | | x | |
+Fazer download das músicas| | x | | |
+Ficar em modo offline| | x | | |
+Sair da conta| x | | | |
+Apagar cache e dados salvos| | | x | |
+Editar dados de conta| x | | | |
+Ajustar o volume| x | | | |
+Escutar playlists de modo aleatório| | x | | |
+Compartilhar álbuns e músicas| | | x | |
+Mudar o perfil padrão para perfil de artista| | x | | |
+Atualizar sua biografia| | x | | |
+Promover sua música| | x | | |
+Atualizar sua foto de perfil, ou do seu álbum.| | x | | |
+Controlar a música na parte superior do perfil do artista| | x | | |
+Colocar os locais onde serão feitos os shows| | x | | |
+Verificar se o perfil de artista realmente pertence ao artista| x | | | |
 
 <h5>A segunda tabela de priorização foi avaliada pelo grupo do spotify</h5>
 
