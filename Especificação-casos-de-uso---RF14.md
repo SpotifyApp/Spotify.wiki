@@ -1,4 +1,3 @@
-<h1>RF14 - Especificação de casos de uso</h1>
 |Data|Versão|Descrição|Autor|
 |----|-----|----|------|
 |18/04/2018|1.0|Especificação da UC08|Geovanne Santos|
